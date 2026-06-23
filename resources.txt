@@ -1,0 +1,151 @@
+╔══════════════════════════════════════════════════════════════╗
+║           📚 RESOURCES & USEFUL LINKS                      ║
+╚══════════════════════════════════════════════════════════════╝
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🐍 PYTHON RESOURCES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• Official Python Docs
+  https://docs.python.org/3/
+
+• Python urllib Documentation
+  https://docs.python.org/3/library/urllib.html
+
+• Python Regex (re module)
+  https://docs.python.org/3/library/re.html
+
+• Real Python - Web Scraping
+  https://realpython.com/beautiful-soup-web-scraping-python/
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🌐 WEB & HTTP RESOURCES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• MDN Web Docs - HTTP
+  https://developer.mozilla.org/en-US/docs/Web/HTTP
+
+• HTTP Status Codes Reference
+  https://httpstatuses.com/
+
+• User-Agent Strings Database
+  https://www.useragentstring.com/
+
+• What is my User Agent?
+  https://www.whatismybrowser.com/detect/what-is-my-user-agent/
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🛠️ TOOLS & ALTERNATIVES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• wget - Download web pages
+  wget https://example.com
+
+• curl - Transfer data from URLs
+  curl -O https://example.com
+
+• httpie - User-friendly HTTP client
+  https://httpie.io/
+
+• BeautifulSoup - HTML parsing
+  https://www.crummy.com/software/BeautifulSoup/
+
+• Scrapy - Web crawling framework
+  https://scrapy.org/
+
+• Selenium - Browser automation
+  https://www.selenium.dev/
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📚 LEARNING RESOURCES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• Automate the Boring Stuff with Python
+  https://automatetheboringstuff.com/
+
+• Python Web Scraping Tutorial
+  https://www.dataquest.io/blog/web-scraping-python/
+
+• HTTP for Humans (Requests library)
+  https://requests.readthedocs.io/
+
+• Web Scraping with Python (O'Reilly)
+  https://www.oreilly.com/library/view/web-scraping-with/9781491985564/
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔒 SECURITY & ETHICS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• robots.txt Specification
+  https://www.robotstxt.org/robotstxt.html
+
+• Web Scraping Ethics Guide
+  https://www.scrapehero.com/how-to-ethically-scrape-the-web/
+
+• Rate Limiting Best Practices
+  https://www.cloudflare.com/learning/bots/what-is-rate-limiting/
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+💻 TERMUX RESOURCES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• Termux Wiki
+  https://wiki.termux.com/
+
+• Termux Packages
+  https://packages.termux.com/
+
+• Install Python in Termux
+  pkg install python
+
+• Install Git in Termux
+  pkg install git
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎨 TERMINAL & CLI TOOLS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• Oh My Zsh
+  https://ohmyz.sh/
+
+• Fig - Terminal Autocomplete
+  https://fig.io/
+
+• Figlet - ASCII Art Text
+  apt install figlet
+
+• Cowsay - Fun Terminal Art
+  apt install cowsay
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 QUICK COMMANDS REFERENCE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+# Clone & Run
+git clone https://github.com/aim914/url-to-html.git
+cd url-to-html
+python3 url_to_html.py
+
+# Python One-liner (save URL to file)
+python3 -c "import urllib.request; urllib.request.urlretrieve('URL', 'page.html')"
+
+# wget alternative
+wget -O page.html https://example.com
+
+# curl alternative
+curl -o page.html https://example.com
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Last Updated: 2024
+Maintained by: aim914
+
+```
